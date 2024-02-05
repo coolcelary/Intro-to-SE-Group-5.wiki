@@ -1,0 +1,1 @@
+This folder will contain all of the meeting documentation for the duration of our project. We will document each meeting by providing the duration of the meeting, the topics we discussed and worked on, and who was present during the meeting.
