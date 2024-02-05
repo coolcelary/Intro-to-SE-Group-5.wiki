@@ -1,0 +1,1 @@
+This folder will contain all of the user stories for our product. We are putting them into a folder to add some organization in the repo.
