@@ -1,6 +1,6 @@
 Title: **Delete Account**
 
-User Story ID: **registered user**
+User Story ID: **Registered User**
 
 ***
 
