@@ -1,4 +1,4 @@
-Duration: 
+Duration: 75min
 
 Topics:
 * Fully complete the SRS document
@@ -6,4 +6,4 @@ Topics:
 * Add extra sections and functions
 * Analyze the grading rubric and ensure we have completed all requirements
 
-Members Present: All
+Members Present: 5
