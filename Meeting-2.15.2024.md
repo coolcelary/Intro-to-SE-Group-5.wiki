@@ -1,10 +1,9 @@
-Meeting Duration:
-1 hour
+Duration: 60min
 
-Accomplishment:
-Started to develop diagrams
-Finished delegating tasks
-Verified diagrams with teacher
+Topics:
+* Started to develop diagrams
+* Finished delegating tasks
+* Verified diagrams with teacher
+* Finished half of the architectural diagram
 
-Members Present:
-All
+Members Present: All
