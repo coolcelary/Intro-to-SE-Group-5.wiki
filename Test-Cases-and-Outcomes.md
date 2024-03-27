@@ -1,5 +1,5 @@
 # Feature 1
-** Test 1: Buyer Login
+**Test 1: Buyer Login**
 * Input: We pass required information into the login function
 *  Output: Information is then stored in the database
 ## Test 2: Seller Login
